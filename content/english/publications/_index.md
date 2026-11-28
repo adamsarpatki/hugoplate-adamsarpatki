@@ -15,6 +15,7 @@ priority: 0.5
 
 ### 2026
 
+- Brandon Sanderson: Hajnalszilánk. Budapest : Delta Vision, 2026. 320 p.
 - Star Wars - 5 perces vakmerő történetek. Budapest : Kolibri, 2026. 192 p.
 - Kelly Knox: Pókember világa. Budapest : Kolibri, 2026. 128 p.
 - Robert Jackson Bennett: Zárvidék. Budapest : Fumax, 2026. 592 p.
