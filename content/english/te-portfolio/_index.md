@@ -7,6 +7,15 @@ changefreq: monthly
 priority: 0.8
 
 columns:
+- title: "Christmas Tree (or Cactus) Beanie"
+  designer: "Brianna Leigh"
+  company: Brianna Leigh
+  image: "/images/brianna-leigh-christmas-tree-cactus-beanie.jpg"
+  keywords: "cactus, chart, Christmas, fairy lights, hat, stranded colorwork, tree"
+  website: "https://www.ravelry.com/designers/brianna-leigh"
+  CTA: "Pattern on Ravelry"
+  pattern_link: "https://www.ravelry.com/patterns/library/christmas-treecactus-beanie"
+
 - title: "Herringbone Brioche Scarf"
   designer: "Brianna Leigh"
   company: Brianna Leigh
