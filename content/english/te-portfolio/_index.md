@@ -1,7 +1,7 @@
 ---
 title: "Portfolio"
 meta_title: "Portfolio"
-description: "Updated: 2026-08-09"
+description: "Updated: 2026-12-18"
 draft: false
 changefreq: monthly
 priority: 0.8
