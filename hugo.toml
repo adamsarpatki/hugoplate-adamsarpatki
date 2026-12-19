@@ -135,7 +135,6 @@ startLevel = 2
 endLevel = 2
 ordered = true
 
-
 ########################### Media types ###########################
 [mediaTypes]
 [mediaTypes."application/manifest+json"]

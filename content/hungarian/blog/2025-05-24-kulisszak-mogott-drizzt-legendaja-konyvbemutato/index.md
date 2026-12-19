@@ -5,7 +5,7 @@ author: Sárpátki Ádám
 slug: kulisszak-mogott-drizzt-legendaja-konyvbemutato
 date: 2025-05-24
 description: "Így készült a Drizzt legendája: Képes útmutató -- fordítói kihívások és könyvbemutató"
-image: ./blog_post_images/2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-thumbnail.jpg
+image: 2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-thumbnail.jpg
 categories:
   - Könyvek
   - Interjú
@@ -33,7 +33,7 @@ A sorozat jelenleg 39 kötetet számlál, ebből a *Drizzt legendája: Képes ú
 
 Szóval a Kolibri megkeresett ezzel a munkával, és én lelkesen vállaltam is -- ezt a könyvsorozatot ugyan nem olvastam még, de már nem is egy barátom emlegette és ajánlotta. Tudtam, hogy Drizzt kicsoda, és mivel szeretem a D&D-t, jobb alkalom nem is kínálkozott rá, hogy egy kicsit fordítói oldalról is belekóstoljak.
 
-![A Kolibri Kiadó gondozásában megjelent Drizzt legendája: Képes útmutató borítója.](./blog_post_images/2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-borito.jpg)
+![A Kolibri Kiadó gondozásában megjelent Drizzt legendája: Képes útmutató borítója.](2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-borito.jpg)
 
 ## Fordítói kihívások
 
@@ -43,7 +43,7 @@ Mindenképpen alkalmazkodni kellett a már megjelent 36 kötet terminológiájá
 
 Mindegyik kölcsönkapott kötet a Delta Vision kiadásában jelent meg, tehát reméltem, hogy koherens egészt alkotnak majd -- és összességében ez így is volt. A Delta Vision láthatóan törekedett arra, hogy a szövegek egységesek legyenek, de néha még így is akadtak következetlenségek, kihagyott dolgok, vagy furcsa megoldások. A hibák valamilyen szinten óhatatlanok egy ilyen hosszú sorozatnál, amin az évek során legalább hat fordító és fogalmam sincs, mennyi szerkesztő dolgozott -- ember legyen a talpán, aki ezt hibátlanul egyben tudná tartani.
 
-![A Mélysötét talán legaranyosabb lakói, a gombaszerű mikonidák fajtái.](./blog_post_images/2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-mikonidak.jpg)
+![A Mélysötét talán legaranyosabb lakói, a gombaszerű mikonidák fajtái.](2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-mikonidak.jpg)
 
 A munkához a könyvsorozat mellett felhasználtam a D&D 3e-hez magyar nyelven is kiadott szabálykönyveket, a *Forgotten Realms világleírás*t, a *Szörnyek könyvé*t, a *Játékosok könyvé*t és a *Kalandmesterek könyvé*t. Más kiadványokba is belenéztem, sőt, még James Lowder *Cyric* c. regénye is jól jött, ugyanis megtaláltam benne a *Frostmaiden* nevet ("Fagyszűz"), ráadásul azon a könyvön is a *Drizzt legendája* sorozat jelenlegi fordítója dolgozott.
 
@@ -51,7 +51,7 @@ Végső soron 693 tételes szójegyzéket[^1] írtam össze a könyvhöz, hivatk
 
 Ez azért is különleges, mert egy hosszabb trilógiához általában legfeljebb 400 tételes terminológiát szoktam írni, és most ezt egy 200 oldalas könyvbe kellett sűríteni. Huhh.
 
-![A Képes útmutató a D&D kasztjaival kapcsolatban is rengeteg információt tartalmaz.](./blog_post_images/2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-kasztok.jpg)
+![A Képes útmutató a D&D kasztjaival kapcsolatban is rengeteg információt tartalmaz.](2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-kasztok.jpg)
 
 ### Technikai részletek
 
@@ -59,7 +59,7 @@ Mivel egy ilyen könyv rengeteg kicsi szövegdobozból áll, ezért nem mindegy,
 
 Emellett a kéziratban világosan jeleznem kell azt is, melyik rész hová tartozik, hogy a szerkesztő, a korrektor és majd a tördelő is elboldoguljon a szöveggel. Ez nem jelent különösebben bonyolult dolgot -- a legtöbbször bőven elég, ha annyit írok, [Bal hasáb] vagy [Jobb hasáb], esetleg [Alak körül], ha egy illusztrációt vesznek körbe a szövegdobozok. Szerencsére a Kolibri munkatársai nagyon profik, eddig még mindent megértettek.
 
-![A Képes útmutató egyik fejezete kifejezetten Drizzt legismertebb ellenségeiről szól.](./blog_post_images/2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-drizzt-ellensegei.jpg)
+![A Képes útmutató egyik fejezete kifejezetten Drizzt legismertebb ellenségeiről szól.](2025-05-24-kulisszak-mogott-drizzt-legendaja-konyvbemutato-drizzt-ellensegei.jpg)
 
 ## A könyvbemutató
 
