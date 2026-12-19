@@ -1,0 +1,15 @@
+{{- $clean := .Destination | strings.TrimPrefix "./" | strings.TrimPrefix "/" -}}
+{{- $src := .Destination -}}
+{{- if not (urls.Parse .Destination).Scheme -}}
+  {{- $img := .Page.Resources.Get $clean -}}
+  {{- if not $img }}{{ $img = resources.Get $clean }}{{ end -}}
+  {{- with $img -}}
+    {{- $src = .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+<figure>
+  <img src="{{ $src | safeURL }}" alt="{{ .Text }}" loading="lazy">
+  {{- with .Title }}
+  <figcaption class="mt-2 text-center text-sm">{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>
